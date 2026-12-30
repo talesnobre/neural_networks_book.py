@@ -8,6 +8,9 @@
 
 Este repositório contém pequenos projetos relacionados ao Deep Learning. Os assuntos estão intimamente ligados aos artigos do Piotr Skalski no [Medium][1]. Este material foi adaptado a partir do trabalho original de Piotr Skalski, com o objetivo de demonstrar os processos de redes neurais e as visualizações que ele aplicou. Agradecemos ao autor por compartilhar seu conhecimento e inspiração.
 
+
+> **Nota de compatibilidade:** Alguns notebooks das pastas `01_mathematics_of_nn` e `04_optimizers` usam grafos legados do TensorFlow 1.x (habilitados via `tensorflow.compat.v1` + `tf.disable_v2_behavior()`). Os notebooks de Keras da pasta `02_exploring_overfitting` seguem a API clássica do Keras 2.
+
 ## Começando
 
 ```bash
